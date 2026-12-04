@@ -88,6 +88,9 @@ export default function Footer() {
             >
               Privacy Policy
             </Link>
+            <Link href="/mercy" className="hover:text-white transition-colors">
+              Mercy
+            </Link>
             <Link href="/about" className="hover:text-white transition-colors">
               About Me
             </Link>
@@ -95,7 +98,7 @@ export default function Footer() {
               Blog
             </Link>
             <Link
-              href="/#books"
+              href="/books#books"
               className="hover:text-white transition-colors"
             >
               Books

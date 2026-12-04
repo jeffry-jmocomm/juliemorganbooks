@@ -56,7 +56,7 @@ export default function NewsletterPage() {
                 {
                   icon: BookOpen,
                   title: "New Release Alerts",
-                  desc: "Never miss a launch. Get notified the moment a new book drops — sometimes before anyone else.",
+                  desc: "Never miss a launch. Get notified the moment a new book drops, sometimes before anyone else.",
                 },
                 {
                   icon: Heart,

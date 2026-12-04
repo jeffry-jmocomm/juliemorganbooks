@@ -42,7 +42,7 @@ export default function Navbar() {
     <>
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[#0a0a12]/85 backdrop-blur-xl border-b border-white/[0.06] px-6 py-4">
         <div className="max-w-6xl w-full mx-auto flex items-center justify-between min-h-[5rem] md:min-h-[7rem]">
-          {/* Logo — always on left */}
+          {/* Logo, always on left */}
           <Link href="/" className="flex items-center flex-shrink-0">
             <img
               src="/julie-morgan-logo.png"
@@ -51,23 +51,28 @@ export default function Navbar() {
             />
           </Link>
 
-          {/* Desktop Links — always on right */}
+          {/* Desktop Links, always on right */}
           <div className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
             <div className="flex items-center gap-6">
   {[
-    { name: "Books", href: "/#books" },
+    { name: "Mercy", href: "/mercy" },
+    { name: "Books", href: "/books#books" },
     { name: "About Me", href: "/about" },
     { name: "Newsletter", href: "/newsletter" },
     { name: "Blog", href: "/blog" },
     { name: "Privacy", href: "/privacy" },
   ].map((item) => {
-    const isActive = item.href !== "/#books" && pathname === item.href;
+    const isActive = item.href !== "/books#books" && pathname === item.href;
     return (
       <Link
         key={item.name}
         href={item.href}
         className={`relative transition-colors duration-300 group ${
-          isActive ? "text-white" : "text-slate-400 hover:text-white"
+          isActive
+            ? "text-white"
+            : item.name === "Mercy"
+              ? "text-[#d4af37] hover:text-[#f1d77a]"
+              : "text-slate-400 hover:text-white"
         }`}
       >
         {item.name}
@@ -196,7 +201,8 @@ export default function Navbar() {
                 Navigation
               </p>
               {[
-                { name: "Books", href: "/#books" },
+                { name: "Mercy", href: "/mercy" },
+                { name: "Books", href: "/books#books" },
                 { name: "Blog", href: "/blog" },
                 { name: "About Me", href: "/about" },
                 { name: "Newsletter", href: "/newsletter" },
@@ -215,9 +221,11 @@ export default function Navbar() {
                   className={`text-3xl font-serif transition-all duration-300 transform ${
   isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
 } ${
-  item.href !== "/#books" && pathname === item.href
+  item.href !== "/books#books" && pathname === item.href
     ? "text-[var(--color-brand-purple-light)]"
-    : "text-white/90 hover:text-[var(--color-brand-purple-light)]"
+    : item.name === "Mercy"
+      ? "text-[#d4af37] hover:text-[#f1d77a]"
+      : "text-white/90 hover:text-[var(--color-brand-purple-light)]"
 }`}
                   style={{ transitionDelay: `${i * 100 + 200}ms` }}
                 >

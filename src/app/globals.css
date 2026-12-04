@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Blue → Purple → Pink spectrum */
+  /* Blue, Purple, Pink spectrum */
   --color-brand-blue: #4f6df5;
   --color-brand-purple: #9333ea;
   --color-brand-purple-light: #a855f7;
@@ -157,7 +157,7 @@ body::before {
   transform: rotateY(-3deg) rotateX(2deg) scale(1.02);
 }
 
-/* ── Fire / Ember glow — now uses the brand spectrum ────────────────────── */
+/* ── Fire / Ember glow, uses the brand spectrum ─────────────────────────── */
 .fire-glow {
   position: relative;
 }
@@ -315,3 +315,107 @@ body::before {
 
 
 
+
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   MERCY CAMPAIGN PAGE (The Forbidden Kiss)
+   Scoped to .mercy so nothing else on the site changes.
+   Surfaces sit in the same midnight indigo family as the site background.
+   ═══════════════════════════════════════════════════════════════════════════ */
+.mercy {
+  --m-bg: #141124;
+  --m-surface: #1c1830;
+  --m-shadow: #120f1d;
+  --m-foot: #0d0b14;
+  --m-gold: #d4af37;
+  --m-crimson: #8b1e24;
+  --m-steel: #8e9aaf;
+  --m-text: #f3f4f6;
+  --m-muted: #b8b5c8;
+  color: var(--m-text);
+}
+
+.mercy h1, .mercy h2, .mercy h3 { color: var(--m-text); }
+
+.mercy-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.mercy-gold-text {
+  background: linear-gradient(90deg, #f1d77a, #d4af37 50%, #b8902a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-bottom: 0.08em;
+}
+
+.mercy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  border-radius: 9999px;
+  background: var(--m-crimson);
+  color: #fff;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+.mercy-btn:hover {
+  background: #a3242b;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(139, 30, 36, 0.5), 0 0 0 1px rgba(212, 175, 55, 0.8);
+}
+.mercy-btn-outline {
+  background: transparent;
+  color: var(--m-gold);
+  border: 1px solid var(--m-gold);
+}
+.mercy-btn-outline:hover {
+  background: rgba(212, 175, 55, 0.12);
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.18);
+}
+.mercy-btn:focus-visible,
+.mercy-link:focus-visible {
+  outline: 2px solid var(--m-gold);
+  outline-offset: 3px;
+}
+
+.mercy-link {
+  color: var(--m-gold);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.mercy-link:hover { color: #f1d77a; }
+
+/* Rain streaks over the hero */
+.mercy-rain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image:
+    repeating-linear-gradient(
+      105deg,
+      transparent 0 14px,
+      rgba(184, 181, 200, 0.18) 14px 15px,
+      transparent 15px 38px
+    );
+  background-size: 120px 240px;
+  animation: mercyRain 1.4s linear infinite;
+}
+@keyframes mercyRain {
+  to { background-position: -40px 240px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mercy-rain { animation: none; }
+}

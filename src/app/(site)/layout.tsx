@@ -13,7 +13,7 @@ export default function SiteLayout({
       <main className="flex-1">{children}</main>
       <Footer />
 
-      {/* MailerLite Universal — powers BookFunnel popup & forms */}
+      {/* MailerLite Universal, powers BookFunnel popup & forms */}
       <Script id="mailerlite-universal" strategy="afterInteractive">
         {`
           (function(m,a,i,l,e,r){ m['MailerLiteObject']=e;function f(){
