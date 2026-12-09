@@ -392,8 +392,7 @@ export default function MercyPage() {
               <dd>
                 <em>The Search for Arielle</em> ($1,000 prize promotion) follows official
                 published eligibility, selection, entry, publicity, and prize rules. For free-entry
-                promotional contests and giveaways, no purchase is necessary to enter or win. A
-                purchase will not improve an individual&rsquo;s opportunity to be selected.
+                promotional contests and giveaways.
               </dd>
             </div>
             <div>
