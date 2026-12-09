@@ -26,6 +26,10 @@ export const LOCATIONS = [
     address: "",
     note: "Opening and activation dates remain subject to confirmation.",
   },
+  {
+    label: "Additional Locations",
+  
+  },
 ];
 
 // Media files. Files in /public/mercy are optional unless noted in the install notes.
