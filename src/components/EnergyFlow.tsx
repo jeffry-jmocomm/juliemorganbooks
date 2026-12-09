@@ -3,7 +3,7 @@
 import React, { useRef, useEffect, useCallback } from "react";
 
 /**
- * EnergyFlow — Canvas-based animated energy tendrils that converge toward
+ * EnergyFlow, Canvas-based animated energy tendrils that converge toward
  * the book cover, mimicking the glowing energy lines on the cover art.
  *
  * Renders on a full-section canvas overlay (pointer-events: none).
@@ -83,7 +83,7 @@ export default function EnergyFlow({
       // End near the focal point with some scatter
       const x3 = cx + (Math.random() - 0.5) * w * 0.12;
       const y3 = cy + (Math.random() - 0.5) * h * 0.15;
-      // Control points — add organic curvature
+      // Control points, add organic curvature
       const midX = (x0 + x3) / 2;
       const midY = (y0 + y3) / 2;
       const perpAngle = angle + Math.PI / 2;

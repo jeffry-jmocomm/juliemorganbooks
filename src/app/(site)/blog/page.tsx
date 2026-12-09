@@ -1,6 +1,7 @@
 import { client } from "@/lib/sanity.client";
 import { urlFor } from "@/lib/sanity.image";
 import Link from "next/link";
+import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import BlogSidebar from "@/components/BlogSidebar";
 
 const POSTS_QUERY = `*[_type == "post" && (
@@ -110,7 +111,7 @@ export default async function BlogPage({
                 href="/blog"
                 className="text-xs font-bold text-[var(--color-brand-purple-light)] hover:text-white transition-colors border border-purple-500/20 px-6 py-3 rounded-full bg-purple-500/5 shadow-lg"
               >
-                ✕ Clear All Filters
+                <X size={14} className="inline mr-1 -mt-0.5" /> Clear All Filters
               </Link>
             </div>
           )}
@@ -183,14 +184,14 @@ export default async function BlogPage({
                           {posts[0].excerpt}
                         </p>
                         <div className="flex items-center gap-4 text-[var(--color-brand-purple-light)] font-bold group-hover:translate-x-2 transition-transform">
-                          Dive into the Story →
+                          Dive into the Story <ArrowRight size={14} className="inline ml-1 -mt-0.5" />
                         </div>
                       </div>
                     </div>
                   </Link>
                 )}
 
-                {/* Masonry Grid of Posts — distributed row-by-row for chronological order */}
+                {/* Masonry Grid of Posts, distributed row-by-row for chronological order */}
                 {(() => {
                   const items = posts.slice(
                     !year && !category && safeCurrentPage === 1 ? 1 : 0,
@@ -257,7 +258,7 @@ export default async function BlogPage({
                         )}
 
                         <div className="text-xs font-bold text-white/40 group-hover:text-[var(--color-brand-purple-light)] transition-colors">
-                          READ STORY →
+                          READ STORY <ArrowRight size={12} className="inline ml-1 -mt-0.5" />
                         </div>
                       </div>
                     </Link>
@@ -320,11 +321,11 @@ export default async function BlogPage({
                             href={buildPageUrl(safeCurrentPage - 1)}
                             className="px-4 py-2 rounded-full glass-panel text-sm font-bold text-slate-400 hover:text-white hover-glow transition-all"
                           >
-                            ← Prev
+                            <ArrowLeft size={14} className="inline mr-1 -mt-0.5" /> Prev
                           </Link>
                         ) : (
                           <span className="px-4 py-2 rounded-full text-sm font-bold text-slate-700 cursor-not-allowed">
-                            ← Prev
+                            <ArrowLeft size={14} className="inline mr-1 -mt-0.5" /> Prev
                           </span>
                         )}
 
@@ -358,11 +359,11 @@ export default async function BlogPage({
                             href={buildPageUrl(safeCurrentPage + 1)}
                             className="px-4 py-2 rounded-full glass-panel text-sm font-bold text-slate-400 hover:text-white hover-glow transition-all"
                           >
-                            Next →
+                            Next <ArrowRight size={14} className="inline ml-1 -mt-0.5" />
                           </Link>
                         ) : (
                           <span className="px-4 py-2 rounded-full text-sm font-bold text-slate-700 cursor-not-allowed">
-                            Next →
+                            Next <ArrowRight size={14} className="inline ml-1 -mt-0.5" />
                           </span>
                         )}
                       </nav>
