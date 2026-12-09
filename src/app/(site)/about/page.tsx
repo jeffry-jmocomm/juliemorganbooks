@@ -128,7 +128,7 @@ export default function AboutPage() {
 
         <div className="mt-16 text-center">
           <Link
-            href="/"
+            href="/books"
             className="inline-flex items-center justify-center px-8 py-3 bg-white/5 hover:bg-[var(--color-brand-purple)] border border-white/10 hover:border-[var(--color-brand-purple)] text-white/80 hover:text-white rounded-full font-medium transition-all duration-300"
           >
             Explore Her Books

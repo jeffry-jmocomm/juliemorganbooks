@@ -1,9 +1,9 @@
-# Full Mercy update (all files, current version)
+# Julie Morgan site update (complete file set)
 
-Unzip into the repo root and overwrite everything. This is every changed file, so nothing is missing.
+Unzip into the repo root and overwrite everything.
 
 DELETE if present from earlier bundles:
 - src/components/mercy/Book3D.tsx
 - src/app/api/sponsorship/route.ts
 
-Then stop and restart `npm run dev`.
+Then restart `npm run dev`.

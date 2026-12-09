@@ -62,7 +62,8 @@ export default function Navbar() {
     { name: "Blog", href: "/blog" },
     { name: "Privacy", href: "/privacy" },
   ].map((item) => {
-    const isActive = pathname === item.href;
+    const isActive =
+      pathname === item.href || (item.href === "/mercy" && pathname === "/");
     return (
       <Link
         key={item.name}
@@ -221,7 +222,7 @@ export default function Navbar() {
                   className={`text-3xl font-serif transition-all duration-300 transform ${
   isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
 } ${
-  pathname === item.href
+  pathname === item.href || (item.href === "/mercy" && pathname === "/")
     ? "text-[var(--color-brand-purple-light)]"
     : item.name === "Mercy"
       ? "text-[#d4af37] hover:text-[#f1d77a]"

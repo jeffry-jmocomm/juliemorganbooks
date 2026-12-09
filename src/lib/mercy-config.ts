@@ -16,19 +16,19 @@ export const PHASE_TWO_PILL = "Launching soon: stay tuned";
 export const LOCATIONS = [
   {
     label: "Initial Activation",
-    name: "Tropical Smoothie Cafe, Central Florida Parkway area, Orlando",
-    address: "5328 Central Florida Parkway, Orlando, FL 32821",
+    name: "Select participating Tropical Smoothie Cafe location",
+    address: "",
     note: "",
   },
   {
     label: "Second Activation",
-    name: "Tropical Smoothie Cafe",
-    address: "1700 W. Sand Lake Road, Orlando, FL 32809",
+    name: "Select participating Tropical Smoothie Cafe location",
+    address: "",
     note: "Opening and activation dates remain subject to confirmation.",
   },
   {
-    label: "Future Expansion",
-    name: "Additional locations",
+    label: "Additional Locations",
+    name: "Additional participating locations",
     address: "",
     note: "Subject to approval and campaign performance.",
   },

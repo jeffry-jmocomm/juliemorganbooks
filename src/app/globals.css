@@ -383,6 +383,16 @@ body::before {
   background: rgba(212, 175, 55, 0.12);
   box-shadow: 0 10px 30px rgba(212, 175, 55, 0.18);
 }
+.mercy-btn-ghost {
+  background: transparent;
+  color: var(--m-text);
+  border: 1px solid rgba(243, 244, 246, 0.35);
+}
+.mercy-btn-ghost:hover {
+  background: rgba(243, 244, 246, 0.08);
+  box-shadow: none;
+  border-color: rgba(243, 244, 246, 0.7);
+}
 .mercy-btn:focus-visible,
 .mercy-link:focus-visible {
   outline: 2px solid var(--m-gold);
@@ -419,3 +429,42 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   .mercy-rain { animation: none; }
 }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   PRIVACY POLICY CONTENT
+   ═══════════════════════════════════════════════════════════════════════════ */
+.policy-content { color: #cbd5e1; line-height: 1.8; font-size: 1rem; }
+.policy-content .policy-title {
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.policy-content .policy-subtitle { font-size: 1.15rem; color: #fff; margin-bottom: 0.5rem; }
+.policy-content .policy-updated { color: #94a3b8; margin-bottom: 2.5rem; }
+.policy-content h2 {
+  scroll-margin-top: 8rem;
+  margin: 3rem 0 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+.policy-content h3 { margin: 1.75rem 0 0.75rem; font-size: 1.05rem; font-weight: 700; color: #e2e8f0; }
+.policy-content p { margin-bottom: 1rem; }
+.policy-content ul, .policy-content ol { margin: 0 0 1.25rem 1.5rem; }
+.policy-content ul { list-style: disc; }
+.policy-content ol { list-style: decimal; }
+.policy-content li { margin-bottom: 0.5rem; padding-left: 0.25rem; }
+.policy-content blockquote {
+  margin: 1rem 0 1.25rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--color-brand-purple);
+  color: #cbd5e1;
+}
+.policy-content a { color: var(--color-brand-purple-light); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.policy-content a:hover { color: #fff; }
+.policy-content strong { color: #f1f5f9; }

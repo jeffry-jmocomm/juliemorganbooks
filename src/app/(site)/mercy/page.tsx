@@ -22,11 +22,11 @@ import {
 export const metadata: Metadata = {
   title: "The Forbidden Kiss | Mercy in Fire & The $1,000 Search for Arielle",
   description:
-    "Sweet temptation. Dangerous secrets. Watch the Mercy in Fire trailer, explore our Tropical Smoothie Cafe Orlando partnership, and enter the $1,000 Search for Arielle.",
+    "Sweet temptation. Dangerous secrets. Watch the Mercy in Fire trailer, explore our Tropical Smoothie Cafe partnership, and enter the $1,000 Search for Arielle.",
   openGraph: {
     title: "The Forbidden Kiss | Mercy in Fire & The $1,000 Search for Arielle",
     description:
-      "Sweet temptation. Dangerous secrets. Watch the Mercy in Fire trailer, explore our Tropical Smoothie Cafe Orlando partnership, and enter the $1,000 Search for Arielle.",
+      "Sweet temptation. Dangerous secrets. Watch the Mercy in Fire trailer, explore our Tropical Smoothie Cafe partnership, and enter the $1,000 Search for Arielle.",
     url: "https://www.juliemorganbooks.com/mercy",
     images: [
       {
@@ -118,13 +118,16 @@ export default function MercyPage() {
               Step into the tropical dark-romance world of <em>Mercy in Fire</em>, Book 1 in{" "}
               <em>The Mercybound Saga</em> (pre-orders are now open). Experience the story beyond
               the page in partnership with{" "}
-              <strong>Tropical Smoothie Cafe</strong> at select Orlando locations, compete in the{" "}
+              <strong>Tropical Smoothie Cafe</strong> at select locations, compete in the{" "}
               <strong>$1,000 Search for Arielle</strong>, and witness a forbidden love that
               threatens Heaven and Hell.
             </p>
-            <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:flex-wrap">
               <RegisterButton>Enter the Search for Arielle</RegisterButton>
               <PreOrderButton />
+              <Link href="/books" className="mercy-btn mercy-btn-ghost">
+                Explore Her Books
+              </Link>
             </div>
             <a
               href="#trailer"
@@ -185,7 +188,7 @@ export default function MercyPage() {
             </div>
 
             <h3 className="mercy-eyebrow mb-4 text-[var(--m-muted)]">
-              Orlando Campaign Activation Locations
+              Campaign Activation Locations
             </h3>
             <ul className="mb-8 space-y-3">
               {LOCATIONS.map((l) => (
@@ -228,7 +231,7 @@ export default function MercyPage() {
           <div className="grid items-center gap-12 lg:grid-cols-[55fr_45fr]">
             <div>
               <p className="mercy-eyebrow mb-4 text-[var(--m-gold)]">
-                Phase One | $1,000 Casting Challenge (Now Open)
+                Phase One | $1,000 Arielle Challenge (Now Open)
               </p>
               <h2 className="mercy-gold-text mb-4 text-4xl font-black md:text-6xl">
                 THE SEARCH FOR ARIELLE
@@ -236,38 +239,68 @@ export default function MercyPage() {
               <p className="mb-6 font-serif text-xl italic text-[var(--m-text)]">
                 &ldquo;Arielle Has a Secret. Do You Have What It Takes to Become Her?&rdquo;
               </p>
+              <p className="mb-4 leading-relaxed text-[var(--m-muted)] md:text-lg">
+                We are searching for someone with the personality, passion, confidence, and fire to
+                bring Arielle to life on screen, across social media, and during Julie
+                Morgan&rsquo;s upcoming book tour for a{" "}
+                <strong className="text-[var(--m-text)]">$1,000 cash prize</strong>.
+              </p>
               <p className="mb-8 leading-relaxed text-[var(--m-muted)] md:text-lg">
-                We are searching for the performer who can capture Arielle&rsquo;s fire and bring
-                her to life on screen, on social media, and on Julie Morgan&rsquo;s upcoming book
-                tour for a <strong className="text-[var(--m-text)]">$1,000 cash prize</strong>.
+                No acting experience necessary. No professional background required. Just your
+                imagination, personality, and fire!
               </p>
 
               <h3 className="mercy-eyebrow mb-4 text-[var(--m-gold)]">How to Participate</h3>
               <ol className="mb-8 space-y-5">
-                {[
-                  [
-                    "Watch the Trailer",
-                    "Study Arielle\u2019s instincts, edge, and attitude in the official teaser at the top of this page.",
-                  ],
-                  [
-                    "Complete the Registration Form",
-                    "Submit your contact details and social handles using our official participant form.",
-                  ],
-                  [
-                    "Post Your Audition Reel",
-                    "Film your portrayal of Arielle, tag Julie Morgan, and include #JulieMorganBooks in your caption.",
-                  ],
-                ].map(([title, body], i) => (
-                  <li key={title} className="flex gap-4">
-                    <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full border border-[var(--m-gold)] font-bold text-[var(--m-gold)]">
-                      {i + 1}
-                    </span>
-                    <p className="leading-relaxed text-[var(--m-muted)]">
-                      <strong className="text-[var(--m-text)]">{title}:</strong> {body}
-                    </p>
-                  </li>
-                ))}
+                <li className="flex gap-4">
+                  <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full border border-[var(--m-gold)] font-bold text-[var(--m-gold)]">
+                    1
+                  </span>
+                  <p className="leading-relaxed text-[var(--m-muted)]">
+                    <strong className="text-[var(--m-text)]">Watch the Trailer:</strong> Discover
+                    Arielle&rsquo;s mysterious world, personality, and attitude by watching the
+                    official Mercy In Fire teaser at the top of this page.
+                  </p>
+                </li>
+                <li className="flex gap-4">
+                  <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full border border-[var(--m-gold)] font-bold text-[var(--m-gold)]">
+                    2
+                  </span>
+                  <p className="leading-relaxed text-[var(--m-muted)]">
+                    <strong className="text-[var(--m-text)]">
+                      Discover Arielle &amp; Pre-Order the Book:
+                    </strong>{" "}
+                    Mercy In Fire releases in February 2027, but your journey begins now! Explore
+                    Arielle&rsquo;s character through our exclusive preview, featuring selected
+                    details from the upcoming book. Pre-order your copy of Mercy In Fire using the{" "}
+                    <a
+                      href={PREORDER_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mercy-link"
+                    >
+                      official book link
+                    </a>{" "}
+                    to discover her complete story when it releases. A free character preview is
+                    available for contest participation; no purchase is required to enter.
+                  </p>
+                </li>
+                <li className="flex gap-4">
+                  <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full border border-[var(--m-gold)] font-bold text-[var(--m-gold)]">
+                    3
+                  </span>
+                  <p className="leading-relaxed text-[var(--m-muted)]">
+                    <strong className="text-[var(--m-text)]">Register &amp; Show Us Your Arielle:</strong>{" "}
+                    Complete the official participant registration form, then create a fun,
+                    original social media video showing how YOU would bring Arielle to life. Tag
+                    Julie Morgan and include #JulieMorganBooks in your caption.
+                  </p>
+                </li>
               </ol>
+
+              <p className="mb-8 text-sm font-bold uppercase tracking-[0.15em] text-[var(--m-gold)] md:text-base">
+                WATCH THE TRAILER. DISCOVER ARIELLE. SHOW US YOUR FIRE!
+              </p>
 
               <RegisterButton>Register for the Search for Arielle</RegisterButton>
               <TermsNote />
@@ -317,13 +350,13 @@ export default function MercyPage() {
             <h2 className="mb-6 text-3xl font-bold md:text-5xl">Partner With the Story</h2>
             <p className="mb-6 leading-relaxed text-[var(--m-muted)] md:text-lg">
               <em>The Forbidden Kiss</em> brings together <em>USA Today</em> bestselling
-              storytelling, live retail activations at select Orlando locations, interactive
+              storytelling, live retail activations at select locations, interactive
               social casting, and live video broadcasts across Facebook, Instagram, and TikTok.
               Brands interested in Diamond Presenting Sponsorships, VIP finale placements, or
               custom promotional integrations can connect directly with our campaign management
               team at{" "}
               <a
-                href="https://jmocomm.com"
+                href="https://www.jmocomm.com/contact"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mercy-link font-bold"
@@ -358,8 +391,9 @@ export default function MercyPage() {
               <dt className="mb-1 font-bold text-[var(--m-text)]">Eligibility &amp; Rules</dt>
               <dd>
                 <em>The Search for Arielle</em> ($1,000 prize promotion) follows official
-                published eligibility, selection, entry, publicity, and prize rules.{" "}
-                <em>No purchase is required to enter where free entry pathways apply.</em>
+                published eligibility, selection, entry, publicity, and prize rules. For free-entry
+                promotional contests and giveaways, no purchase is necessary to enter or win. A
+                purchase will not improve an individual&rsquo;s opportunity to be selected.
               </dd>
             </div>
             <div>
@@ -385,8 +419,7 @@ export default function MercyPage() {
             <div>
               <dt className="mb-1 font-bold text-[var(--m-text)]">Partnership Disclaimer</dt>
               <dd>
-                In partnership with Tropical Smoothie Cafe at select participating Orlando
-                locations. Specific in-cafe promotions, menu rollouts, and event dates remain
+                In partnership with Tropical Smoothie Cafe at select participating locations. Specific in-cafe promotions, menu rollouts, and event dates remain
                 subject to final operational confirmation.
               </dd>
             </div>
