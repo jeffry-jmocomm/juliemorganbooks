@@ -257,7 +257,7 @@ export default function MercyPage() {
                     1
                   </span>
                   <p className="leading-relaxed text-[var(--m-muted)]">
-                    <strong className="text-[var(--m-text)]">Watch the Trailer:</strong> Discover
+                    <strong className="text-[var(--m-text)]">Watch the Trailer: </strong> Discover
                     Arielle&rsquo;s mysterious world, personality, and attitude by watching the
                     official Mercy In Fire teaser at the top of this page.
                   </p>
@@ -282,7 +282,7 @@ export default function MercyPage() {
                       official book link
                     </a>{" "}
                     to discover her complete story when it releases. A free character preview is
-                    available for contest participation; no purchase is required to enter.
+                    available for contest participation.
                   </p>
                 </li>
                 <li className="flex gap-4">
