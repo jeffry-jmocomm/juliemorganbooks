@@ -5,7 +5,7 @@ import { Loader2 } from "lucide-react";
 import { SPONSORSHIP_FORM_URL } from "@/lib/mercy-config";
 
 type Status = "idle" | "loading" | "success" | "error";
-type Errors = Partial<Record<"name" | "company" | "email", string>>;
+type Errors = Partial<Record<"name" | "company" | "email" | "phone" | "message", string>>;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -33,6 +33,10 @@ export default function SponsorshipForm() {
     if (!values.email.trim()) next.email = "Please enter your work email.";
     else if (!EMAIL_RE.test(values.email.trim()))
       next.email = "Please enter a valid email address.";
+    if (!values.phone.trim()) next.phone = "Please enter your phone number.";
+    else if (values.phone.replace(/\D/g, "").length < 7)
+      next.phone = "Please enter a valid phone number.";
+    if (!values.message.trim()) next.message = "Please tell us about your partnership interest.";
     return next;
   };
 
@@ -161,7 +165,7 @@ export default function SponsorshipForm() {
         </div>
         <div>
           <label htmlFor="sp-phone" className="mb-2 block text-sm font-semibold text-[var(--m-text)]">
-            Phone Number
+            Phone Number <span className="text-[var(--m-gold)]">*</span>
           </label>
           <input
             id="sp-phone"
@@ -169,22 +173,36 @@ export default function SponsorshipForm() {
             autoComplete="tel"
             value={values.phone}
             onChange={set("phone")}
-            className={`${field} border-white/10`}
+            aria-invalid={!!errors.phone}
+            aria-describedby={errors.phone ? "sp-phone-err" : undefined}
+            className={`${field} ${errors.phone ? "border-red-400" : "border-white/10"}`}
           />
+          {errors.phone && (
+            <p id="sp-phone-err" className="mt-1 text-xs text-red-300">
+              {errors.phone}
+            </p>
+          )}
         </div>
       </div>
 
       <div>
         <label htmlFor="sp-message" className="mb-2 block text-sm font-semibold text-[var(--m-text)]">
-          Partnership Interest / Message
+          Partnership Interest / Message <span className="text-[var(--m-gold)]">*</span>
         </label>
         <textarea
           id="sp-message"
           rows={4}
           value={values.message}
           onChange={set("message")}
-          className={`${field} border-white/10 resize-y`}
+          aria-invalid={!!errors.message}
+          aria-describedby={errors.message ? "sp-message-err" : undefined}
+          className={`${field} ${errors.message ? "border-red-400" : "border-white/10"} resize-y`}
         />
+        {errors.message && (
+          <p id="sp-message-err" className="mt-1 text-xs text-red-300">
+            {errors.message}
+          </p>
+        )}
       </div>
 
       {/* honeypot: hidden from people, bots tend to fill it */}

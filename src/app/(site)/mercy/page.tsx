@@ -327,7 +327,7 @@ export default function MercyPage() {
               <p className="mb-8 leading-relaxed text-[var(--m-muted)] md:text-lg">
                 Every Arielle needs her Jace, the demon sent to break her who risked everything
                 for love. Launching <strong className="text-[var(--m-text)]">soon</strong>,{" "}
-                <em>The Search for Jace</em> opens the spotlight to male performers and creators
+                <em>The Search for Jace</em> opens the spotlight to performers and creators
                 through dramatic readings, character challenges, and supervised screen-chemistry
                 scenes leading into our <em>Taste of Forbidden Love</em> VIP Finale.
               </p>

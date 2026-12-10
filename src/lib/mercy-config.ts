@@ -28,6 +28,7 @@ export const LOCATIONS = [
   },
   {
     label: "Additional Locations",
+    note: "Additional locations coming 2027",
   
   },
 ];
