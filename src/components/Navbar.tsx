@@ -56,7 +56,7 @@ export default function Navbar() {
             <div className="flex items-center gap-6">
   {[
     { name: "Home", href: "/books" },
-    { name: "Mercy", href: "/mercy" },
+    { name: "Books", href: "/mercy" },
     { name: "About Me", href: "/about" },
     { name: "Newsletter", href: "/newsletter" },
     { name: "Blog", href: "/blog" },
